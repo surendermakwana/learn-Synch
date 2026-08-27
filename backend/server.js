@@ -22,6 +22,7 @@ const ALLOWED_ORIGINS = [
   'http://127.0.0.1:3000',
 //   'https://learnsyncmadeeasy.netlify.app',  
   'https://learnsynch.netlify.app',// Netlify frontend
+  
 ];
 // Accept any *.netlify.app subdomain automatically
 app.use((req, res, next) => {
