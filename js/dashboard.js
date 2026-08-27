@@ -1,5 +1,5 @@
 // ── Backend base URL (Render deployment) ──
-const API_BASE = 'https://learnsync-9nyy.onrender.com';
+const API_BASE = 'https://learnsynch-backend.onrender.com';
 
 // Dashboard JS — real data only
 document.addEventListener('DOMContentLoaded', async () => {

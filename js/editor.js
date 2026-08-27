@@ -3,7 +3,7 @@
    ============================================================ */
 
 // ── Backend base URL (Render deployment) ──
-const API_BASE = 'https://learnsync-9nyy.onrender.com';
+const API_BASE = 'https://learnsynch-backend.onrender.com';
 
 // ── Starter code per language ──
 const STARTER = {
@@ -1237,7 +1237,7 @@ const screenLabel = document.getElementById('screen-label');
 
 // Initialize Socket.io connection (if backend is running)
 try {
-  socket = io('https://learnsync-9nyy.onrender.com');
+  socket = io('https://learnsynch-backend.onrender.com');
   
   socket.on('connect', () => {
     console.log('Connected to signaling server:', socket.id);
