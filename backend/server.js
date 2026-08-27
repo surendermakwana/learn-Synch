@@ -20,7 +20,8 @@ const ALLOWED_ORIGINS = [
   'https://learnsync-9nyy.onrender.com',   // Render (self)
   'http://localhost:3000',                  // local dev
   'http://127.0.0.1:3000',
-  'https://learnsyncmadeeasy.netlify.app',  // Netlify frontend
+//   'https://learnsyncmadeeasy.netlify.app',  
+  'https://learnsynch.netlify.app',// Netlify frontend
 ];
 // Accept any *.netlify.app subdomain automatically
 app.use((req, res, next) => {
