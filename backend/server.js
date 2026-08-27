@@ -150,8 +150,7 @@ app.post('/api/auth/register', authLimiter, async (req, res) => {
             { id: user._id, email: user.email, firstName: user.firstName, lastName: user.lastName },
             process.env.JWT_SECRET, { expiresIn: '1d' }
         );
-        res.cookie('token', token, { httpOnly: true, secure: process.env.NODE_ENV === 'production', sameSite: 'strict', maxAge: 86400000 });
-        res.status(201).json({ success: true, user: { firstName: user.firstName, lastName: user.lastName, email: user.email } });
+        res.cookie('token', token, { httpOnly: true, secure: true, sameSite: 'none', maxAge: 86400000 });        res.status(201).json({ success: true, user: { firstName: user.firstName, lastName: user.lastName, email: user.email } });
     } catch (err) {
         console.error('Registration error:', err);
         res.status(500).json({ error: 'Server error during registration. Please try again.' });
@@ -170,8 +169,7 @@ app.post('/api/auth/login', authLimiter, async (req, res) => {
             { id: user._id, email: user.email, firstName: user.firstName, lastName: user.lastName },
             process.env.JWT_SECRET, { expiresIn: '1d' }
         );
-        res.cookie('token', token, { httpOnly: true, secure: process.env.NODE_ENV === 'production', sameSite: 'strict', maxAge: 86400000 });
-        res.status(200).json({ success: true, user: { firstName: user.firstName, lastName: user.lastName, email: user.email } });
+        res.cookie('token', token, { httpOnly: true, secure: true, sameSite: 'none', maxAge: 86400000 });        res.status(200).json({ success: true, user: { firstName: user.firstName, lastName: user.lastName, email: user.email } });
     } catch (err) {
         console.error('Login error:', err);
         res.status(500).json({ error: 'Server error during login. Please try again.' });
@@ -189,8 +187,7 @@ app.post('/api/auth/demo', async (req, res) => {
             { id: user._id, email: user.email, firstName: user.firstName, lastName: user.lastName },
             process.env.JWT_SECRET, { expiresIn: '1d' }
         );
-        res.cookie('token', token, { httpOnly: true, secure: process.env.NODE_ENV === 'production', sameSite: 'strict', maxAge: 86400000 });
-        res.status(200).json({ success: true, user: { firstName: user.firstName, lastName: user.lastName, email: user.email } });
+        res.cookie('token', token, { httpOnly: true, secure: true, sameSite: 'none', maxAge: 86400000 });        res.status(200).json({ success: true, user: { firstName: user.firstName, lastName: user.lastName, email: user.email } });
     } catch (err) {
         console.error('Demo login error:', err);
         res.status(500).json({ error: 'Server error during demo login.' });
